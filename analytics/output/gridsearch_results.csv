@@ -1,0 +1,2 @@
+Best Parameter,CV Score,OOB Score
+"{'classifier__max_depth': 5, 'classifier__max_features': 'sqrt', 'classifier__n_estimators': 100}",0.8199448438885059,0.8087201125175809
