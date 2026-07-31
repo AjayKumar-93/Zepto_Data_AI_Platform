@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langgraph
+langchain
+chromadb
+sentence-transformers
+pydantic
+numpy
+torch
+transformers
